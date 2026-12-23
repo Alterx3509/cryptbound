@@ -1,9 +1,7 @@
 {
   "source": "Alaska Department of Fish and Game",
-  "updated_at": "2026-12-23T14:02:32.249632+00:00",
-  "failures": [
-    "Kasilof River: [Errno 104] Connection reset by peer"
-  ],
+  "updated_at": "2026-12-23T23:12:32.605838+00:00",
+  "failures": [],
   "rivers": [
     {
       "id": "kenai",
@@ -31,7 +29,7 @@
       "cumulative": 1055565,
       "seven_day_total": 74079,
       "three_day_average": 7908,
-      "status": "FINAL \u00b7 CACHED",
+      "status": "FINAL",
       "note": "Final day for counts on the Kasilof. South Bank: 2,007; North Bank: 4,288",
       "official_url": "https://www.adfg.alaska.gov/sf/FishCounts/index.cfm?ADFG=main.displayResults&COUNTLOCATIONID=41&SPECIESID=420&YEAR=2026"
     },
